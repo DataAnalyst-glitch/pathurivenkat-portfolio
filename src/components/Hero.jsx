@@ -44,8 +44,8 @@ function Hero() {
           </div>
 
           <p className="hero-proof">
-            2+ real hostels using DigiHostel · Live products shipped · Paying client work
-            delivered
+            Clawback Hour live for scam victims · 2+ real hostels using DigiHostel · Paying
+            client work delivered
           </p>
         </div>
       </div>

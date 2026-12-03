@@ -3,6 +3,18 @@
 // from Firestore (src/hooks/useProjects.js), not this file.
 export const projects = [
   {
+    id: 'clawback-hour',
+    name: 'Clawback Hour',
+    accent: '#34d399',
+    description:
+      'Free first-hour kit for people in India right after an online scam: one question, then six calm steps, with the 1930 helpline one tap away on every screen, even offline. On-device AI reads the scam message, and the person confirms every value. English and Telugu, open source.',
+    tech: ['React', 'PWA', 'Gemini Nano', 'Firebase AI Logic', 'Kiro'],
+    status: 'Live and free · 3,307 automated tests · built for Kiroween 2026',
+    link: 'https://clawback-hour.netlify.app',
+    linkLabel: 'Open the app',
+    proves: 'Can ship a safety-critical, spec-first product with AI that never decides for the user',
+  },
+  {
     id: 'digihostel',
     name: 'DigiHostel',
     accent: '#facc15',
@@ -62,3 +74,6 @@ export const projects = [
     proves: 'Can build and deploy a live operational tool a real business depends on daily, not just a demo',
   },
 ]
+
+// Flagship product, shown first even before the Firestore list is updated.
+export const featuredProject = projects[0]

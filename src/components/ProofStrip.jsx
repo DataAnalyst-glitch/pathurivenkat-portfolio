@@ -2,6 +2,12 @@ import './ProofStrip.css'
 
 const proofItems = [
   {
+    id: 'clawback-hour',
+    name: 'Clawback Hour',
+    line: 'Live and free · scam first-hour kit · built with Kiro',
+    link: 'https://clawback-hour.netlify.app',
+  },
+  {
     id: 'digihostel',
     name: 'DigiHostel',
     line: 'Live on Play Store · Used by 2 hostels',

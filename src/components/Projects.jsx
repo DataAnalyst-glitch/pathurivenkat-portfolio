@@ -1,11 +1,15 @@
 import './Projects.css'
 import { useProjects } from '../hooks/useProjects'
 import { caseStudyProblems, defaultCaseStudyProblem } from '../data/caseStudyProblems'
+import { featuredProject } from '../data/projects'
 
 function Projects() {
-  const { projects, loading } = useProjects()
+  const { projects: stored, loading } = useProjects()
+  const projects = stored.some((p) => p.name === featuredProject.name)
+    ? stored
+    : [featuredProject, ...stored]
 
-  if (loading || projects.length === 0) return null
+  if (loading) return null
 
   return (
     <section id="projects" className="projects" aria-label="Case studies">
@@ -24,7 +28,10 @@ function Projects() {
               <div className="project-case-block">
                 <p className="project-case-label">The problem</p>
                 <p className="project-case-text">
-                  {caseStudyProblems[project.id] ?? defaultCaseStudyProblem}
+                  {caseStudyProblems[project.id] ??
+                    (project.name === featuredProject.name
+                      ? caseStudyProblems[featuredProject.id]
+                      : defaultCaseStudyProblem)}
                 </p>
               </div>
 
@@ -33,7 +40,7 @@ function Projects() {
                 <p className="project-case-text">{project.description}</p>
               </div>
 
-              {project.tech.length > 0 && (
+              {project.tech?.length > 0 && (
                 <ul className="project-tech">
                   {project.tech.map((tech) => (
                     <li key={tech}>{tech}</li>
