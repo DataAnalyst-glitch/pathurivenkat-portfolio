@@ -8,6 +8,12 @@ const proofItems = [
     link: 'https://clawback-hour.netlify.app',
   },
   {
+    id: 'toolmark',
+    name: 'Toolmark',
+    line: 'Open source · checks every Kiro tick with your own test',
+    link: 'https://github.com/DataAnalyst-glitch/Toolmark',
+  },
+  {
     id: 'digihostel',
     name: 'DigiHostel',
     line: 'Live on Play Store · Used by 2 hostels',

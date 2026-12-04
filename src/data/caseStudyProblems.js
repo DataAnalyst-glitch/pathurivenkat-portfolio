@@ -4,6 +4,8 @@
 export const caseStudyProblems = {
   'clawback-hour':
     'After an online scam in India, the first hour matters most, but most families do not know what to say on the 1930 helpline or what to put in each portal field.',
+  toolmark:
+    'An AI agent can tick a task as done, but a reviewer still has to ask whether the team\'s own tests actually passed on that code.',
   digihostel:
     'Hostels were tracking attendance, fees, outing passes, and notices manually across Warden, Student, and Parent roles, with no shared system.',
   srdevelopers:

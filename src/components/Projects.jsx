@@ -1,13 +1,12 @@
 import './Projects.css'
 import { useProjects } from '../hooks/useProjects'
 import { caseStudyProblems, defaultCaseStudyProblem } from '../data/caseStudyProblems'
-import { featuredProject } from '../data/projects'
+import { featuredProjects } from '../data/projects'
 
 function Projects() {
   const { projects: stored, loading } = useProjects()
-  const projects = stored.some((p) => p.name === featuredProject.name)
-    ? stored
-    : [featuredProject, ...stored]
+  const missing = featuredProjects.filter((f) => !stored.some((p) => p.name === f.name))
+  const projects = [...missing, ...stored]
 
   if (loading) return null
 
@@ -29,9 +28,8 @@ function Projects() {
                 <p className="project-case-label">The problem</p>
                 <p className="project-case-text">
                   {caseStudyProblems[project.id] ??
-                    (project.name === featuredProject.name
-                      ? caseStudyProblems[featuredProject.id]
-                      : defaultCaseStudyProblem)}
+                    caseStudyProblems[featuredProjects.find((f) => f.name === project.name)?.id] ??
+                    defaultCaseStudyProblem}
                 </p>
               </div>
 

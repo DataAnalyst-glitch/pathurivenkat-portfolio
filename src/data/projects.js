@@ -15,6 +15,18 @@ export const projects = [
     proves: 'Can ship a safety-critical, spec-first product with AI that never decides for the user',
   },
   {
+    id: 'toolmark',
+    name: 'Toolmark',
+    accent: '#f59e0b',
+    description:
+      'Open-source Kiro Power that checks every ticked Kiro spec task against the owner\'s own test, run outside the agent, and records each claim in a hash-chained ledger. Verdicts: PROVEN, CONTRADICTED, NOT_PROVEN or UNKNOWN. Toolmark checked its own Kiro build: 65 of 71 ticks PROVEN, 0 CONTRADICTED, 6 UNKNOWN.',
+    tech: ['Node.js', 'Kiro hooks', 'MCP', 'Kiro Power', 'fast-check'],
+    status: 'Open source · 464 automated tests · built for Kiroween 2026',
+    link: 'https://github.com/DataAnalyst-glitch/Toolmark',
+    linkLabel: 'View on GitHub',
+    proves: 'Can build developer tools that make an AI agent prove its work',
+  },
+  {
     id: 'digihostel',
     name: 'DigiHostel',
     accent: '#facc15',
@@ -77,3 +89,4 @@ export const projects = [
 
 // Flagship product, shown first even before the Firestore list is updated.
 export const featuredProject = projects[0]
+export const featuredProjects = projects.slice(0, 2)
